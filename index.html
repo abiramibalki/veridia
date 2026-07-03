@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERIDIA — Cultivating Conscious Style</title>
+
+  <!-- External Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Site Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+
+    <a href="#home" class="logo-group">
+      <img src="logo.png" alt="VERIDIA Logo" class="logo-img" width="1000px" height="700px"/>
+      <span class="logo-text">VER<span class="logo-accent">I</span>DIA</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="nav-icon" id="searchBtn" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button class="nav-icon" id="darkToggle" aria-label="Toggle dark mode">
+        <i class="fa-regular fa-moon"></i>
+      </button>
+      <button class="nav-icon cart-icon-wrap" id="cartToggle" aria-label="Open cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+      <button class="btn-signup" onclick="showToast('Sign up coming soon!')">Sign Up</button>
+    </div>
+
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">Spring / Summer 2026</p>
+      <h1 class="hero-title">Wear <em>what</em><br />you believe</h1>
+      <p class="hero-tagline">
+        VERIDIA is a women's clothing brand rooted in grace, tradition,
+        and the quiet confidence of conscious dressing.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('collections').scrollIntoView({behavior:'smooth'})">
+          Shop Collections
+        </button>
+        <a href="#about" class="btn-outline">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Styles curated</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Natural fibres</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Collections</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       COLLECTIONS
+  ============================================================ -->
+  <section class="collections-section" id="collections">
+
+    <header class="coll-header">
+      <div class="coll-header-left">
+        <p class="eyebrow">2026 Collections</p>
+        <h2 class="section-title">Shop by category</h2>
+      </div>
+      <p class="coll-header-note">
+        From everyday casuals to festive occasion wear — every piece crafted
+        for the conscious Indian woman.
+      </p>
+    </header>
+
+    <div class="category-grid">
+
+      <!-- Ethnic Wear (wide) -->
+      <article class="cat-card wide" data-category="ethnic">
+        <img
+          class="cat-img"
+          src="festive ethnic wear.jpg"
+          alt="Ethnic Wear"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Festive</span>
+          <h3 class="cat-name">Ethnic Wear</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Crop Tops -->
+      <article class="cat-card" data-category="croptops">
+        <img
+          class="cat-img"
+          src="crop top.jpg"
+          alt="Crop Tops"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Casual</span>
+          <h3 class="cat-name">Crop Tops</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Skirts -->
+      <article class="cat-card" data-category="skirts">
+        <img
+          class="cat-img"
+          src="skirts.jpg"
+          alt="Skirts"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Essentials</span>
+          <h3 class="cat-name">Skirts</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Kurtis -->
+      <article class="cat-card" data-category="kurtis">
+        <img
+          class="cat-img"
+          src="kurtis.jpg"
+          alt="Kurtis"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Daily Wear</span>
+          <h3 class="cat-name">Kurtis</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Sarees -->
+      <article class="cat-card" data-category="sarees">
+        <img
+          class="cat-img"
+          src="saree.jpg"
+          alt="Sarees"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Tradition</span>
+          <h3 class="cat-name">Sarees</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Casual Wear -->
+      <article class="cat-card" data-category="casual">
+        <img
+          class="cat-img"
+          src="casual wear.jpg"
+          alt="Casual Wear"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Everyday</span>
+          <h3 class="cat-name">Casual Wear</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- T-Shirts -->
+      <article class="cat-card" data-category="tshirts">
+        <img
+          class="cat-img"
+          src="tshirts.jpg"
+          alt="T-Shirts"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Everyday</span>
+          <h3 class="cat-name">T-Shirts</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Shalwar -->
+      <article class="cat-card" data-category="shalwar">
+        <img
+          class="cat-img"
+          src="shalwar.jpg"
+          alt="Shalwar Suits"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Traditional</span>
+          <h3 class="cat-name">Shalwar Suits</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Lehenga (wide) -->
+      <article class="cat-card wide" data-category="lehenga">
+        <img
+          class="cat-img"
+          src="lehenga.jpg"
+          alt="Lehenga"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Bridal &amp; Festive</span>
+          <h3 class="cat-name">Lehenga</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+      <!-- Maxi & Midi Dresses -->
+      <article class="cat-card" data-category="dresses">
+        <img
+          class="cat-img"
+          src="maxi midi.jpg"
+          alt="Maxi and Midi Dresses"
+          loading="lazy"
+        />
+        <div class="cat-overlay">
+          <span class="cat-tag">Dresses</span>
+          <h3 class="cat-name">Maxi &amp; Midi Dresses</h3>
+          <span class="cat-count"></span>
+          <button class="btn-explore-cat">Explore Collection</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section class="about-section" id="about">
+
+    <div class="about-text">
+      <p class="about-label eyebrow">Our Story</p>
+      <h2 class="section-title">Cultivating<br />conscious style</h2>
+      <p class="about-body">
+        VERIDIA was born from a simple belief: that what you wear can be an act
+        of care — for yourself, for the makers behind each garment, and for the
+        world we share. We design for women who want more than trends.
+      </p>
+      <p class="about-body">
+        Every piece in our collection is made from natural, organic materials
+        sewn in small batches in family-owned workshops across South India.
+        No waste. No compromise.
+      </p>
+      <button class="btn-outline about-btn" onclick="showToast('Full story coming soon!')">
+        Read full story
+      </button>
+      <div class="about-vals">
+        <div class="about-val">
+          <span class="aval-num">100%</span>
+          <span class="aval-label">Natural fibres</span>
+        </div>
+        <div class="about-val">
+          <span class="aval-num">Fair</span>
+          <span class="aval-label">Trade certified</span>
+        </div>
+        <div class="about-val">
+          <span class="aval-num">0 waste</span>
+          <span class="aval-label">Production goal</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-img-wrap">
+      <img
+        class="about-img"
+        src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=700&auto=format&fit=crop"
+        alt="Conscious craftsmanship"
+        loading="lazy"
+      />
+      <div class="about-badge">
+        <p>"Style that begins with a conscience."</p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section class="contact-section" id="contact">
+
+    <div class="contact-info">
+      <p class="eyebrow">Get in touch</p>
+      <h2 class="section-title">We'd love<br />to hear from you</h2>
+      <p class="section-sub">
+        Questions about sizing, styling, or our sustainability pledge?
+        We read every message.
+      </p>
+
+      <ul class="contact-list">
+        <li class="contact-line">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            hello@veridia.in
+          </div>
+        </li>
+        <li class="contact-line">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            +91 96293 50716 
+          </div>
+        </li>
+        <li class="contact-line">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <strong>Studio</strong>
+            Coimbatore, Tamil Nadu, India
+          </div>
+        </li>
+        <li class="contact-line">
+          <i class="fa-brands fa-instagram"></i>
+          <div>
+            <strong>Instagram</strong>
+            @veridia.style
+          </div>
+        </li>
+        <li class="contact-line">
+          <i class="fa-brands fa-youtube"></i>
+          <div>
+            <strong>Youtube</strong>
+            @veridia.style
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form" onsubmit="handleFormSubmit(event)">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="firstName">First name</label>
+          <input type="text" id="firstName" placeholder="Priya" required />
+        </div>
+        <div class="form-field">
+          <label for="lastName">Last name</label>
+          <input type="text" id="lastName" placeholder="Sharma" />
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="priya@example.com" required />
+      </div>
+      <div class="form-field">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send message</button>
+    </form>
+
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="footer-logo">
+      <img src="logo.png" alt="VERIDIA Logo" class="footer-logo-img" />
+      <span>VERIDIA</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 VERIDIA. All rights reserved.</p>
+  </footer>
+
+
+  <!-- ============================================================
+       CART PANEL
+  ============================================================ -->
+  <div class="cart-overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-label="Shopping cart">
+
+    <aside class="cart-panel">
+
+      <div class="cart-top">
+        <h2 class="cart-heading">Your bag</h2>
+        <button class="cart-close" id="cartClose" aria-label="Close cart">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <p class="cart-empty-msg">Your bag is empty</p>
+      </div>
+
+      <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+        <button class="checkout-btn" onclick="showToast('Checkout coming soon!')">
+          Proceed to checkout
+        </button>
+      </div>
+
+    </aside>
+
+  </div>
+
+
+  <!-- ============================================================
+       EXPLORE PAGE (full-screen overlay)
+  ============================================================ -->
+  <div class="explore-page" id="explorePage" role="dialog" aria-modal="true">
+
+    <div class="explore-topbar">
+      <button class="back-btn" id="exploreBack">
+        <i class="fa-solid fa-arrow-left"></i> Back to collections
+      </button>
+      <span class="explore-cat-title" id="exploreTitle">Collection</span>
+    </div>
+
+    <div class="explore-inner">
+
+      <div class="explore-cat-hero">
+        <span class="explore-cat-icon" id="exploreIcon" aria-hidden="true"></span>
+        <div class="explore-cat-info">
+          <h2 id="exploreCatName"></h2>
+          <p id="exploreCatDesc"></p>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ============================================================
+       TOAST NOTIFICATION
+  ============================================================ -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+  <!-- Site Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
